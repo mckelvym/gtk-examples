@@ -7,8 +7,7 @@ GTK+ 2 and Glade examples in C++ from 2008: hello world programs, book exercises
 ## Context
 
 The programs are practice work for GTK+ 2 and libglade.
-The exercise numbers probably come from Andrew Krause's [*Foundations of GTK+ Development*](https://www.oreilly.com/library/view/foundations-of-gtk/9781590597934/) (Apress, 2007).
-This is not certain.
+The exercises come from Andrew Krause's [*Foundations of GTK+ Development*](https://www.oreilly.com/library/view/foundations-of-gtk/9781590597934/) (Apress, 2007).
 
 Each folder has its own `makefile`. The folders are:
 
