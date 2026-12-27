@@ -1,0 +1,10 @@
+.DS_Store
+.idea
+*~
+*.o
+/helloworld/hello_world
+/helloworld2/hello_world
+/exercise_2.1/example
+/exercise_2.2/example
+/template_app/my_prog
+/stocktool/stocktool
